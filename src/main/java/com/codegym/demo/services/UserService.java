@@ -16,7 +16,7 @@ import java.util.List;
 
 @Service
 public class UserService {
-    private static final String UPLOAD_DIR = "/Users/luanpv/Desktop/demo/src/main/webapp/WEB-INF/resources/uploads";
+    private static final String UPLOAD_DIR = "C:/Users/admin/IdeaProjects/C0424G1-demo-spring-mvc/src/main/webapp/WEB-INF/resources/uploads/";
     private UserDAO userDAO;
 
     public UserService(UserDAO userDAO){

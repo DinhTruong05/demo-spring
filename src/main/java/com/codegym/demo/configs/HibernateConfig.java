@@ -16,9 +16,9 @@ public class HibernateConfig {
     @Bean
     public DataSource dataSource() {
         HikariConfig cfg = new HikariConfig();
-        cfg.setJdbcUrl("jdbc:mysql://localhost:3306/app_db?useSSL=false&serverTimezone=UTC");
+        cfg.setJdbcUrl("jdbc:mysql://localhost:3306/applibrary?useSSL=false&serverTimezone=UTC");
         cfg.setUsername("root");
-        cfg.setPassword("123456@Abc");
+        cfg.setPassword("Dinhtruong95");
         cfg.setDriverClassName("com.mysql.cj.jdbc.Driver");
         cfg.setMaximumPoolSize(10);
         return new HikariDataSource(cfg);
