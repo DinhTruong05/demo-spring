@@ -7,6 +7,10 @@ public class UserDTO {
     private String email;
     private String phone;
     private String imageUrl;
+    private String departmentName;
+    private Long departmentId;
+    private String roleName;
+    private Long roleId;
 
     public UserDTO() {
     }
@@ -72,5 +76,37 @@ public class UserDTO {
 
     public String getImageUrl() {
         return imageUrl;
+    }
+
+    public String getDepartmentName() {
+        return departmentName;
+    }
+
+    public void setDepartmentName(String departmentName) {
+        this.departmentName = departmentName;
+    }
+
+    public Long getDepartmentId() {
+        return departmentId;
+    }
+
+    public void setDepartmentId(Long departmentId) {
+        this.departmentId = departmentId;
+    }
+
+    public String getRoleName() {
+        return roleName;
+    }
+
+    public void setRoleName(String roleName) {
+        this.roleName = roleName;
+    }
+
+    public Long getRoleId() {
+        return roleId;
+    }
+
+    public void setRoleId(Long roleId) {
+        this.roleId = roleId;
     }
 }

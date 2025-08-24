@@ -10,6 +10,6 @@ public class HomeController {
     @GetMapping
     public String showHomePage() {
         // Return the name of the view for the home page
-        return "index"; // This will resolve to /WEB-INF/views/home.jsp
+        return "homepage"; // This will resolve to /WEB-INF/views/home.jsp
     }
 }
